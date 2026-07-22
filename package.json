@@ -1,0 +1,57 @@
+{
+  "name": "omnipost-adapt",
+  "version": "0.1.0",
+  "description": "AI-powered content adaptation for TikTok, YouTube Shorts, and Instagram Reels. One brief → platform-native captions, titles, and hashtags.",
+  "type": "module",
+  "bin": {
+    "omnipost-adapt": "./dist/cli.js"
+  },
+  "main": "./dist/adapt.js",
+  "exports": {
+    ".": "./dist/adapt.js",
+    "./cli": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "content-creation",
+    "social-media",
+    "ai-content",
+    "tiktok",
+    "youtube",
+    "instagram",
+    "content-marketing",
+    "video-marketing",
+    "gemini",
+    "content-adaptation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bakasa/omnipost-adapt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bakasa/omnipost-adapt/issues"
+  },
+  "homepage": "https://github.com/bakasa/omnipost-adapt#readme",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
